@@ -1,18 +1,18 @@
-# Agile Statement
+### Agile Statement
 
 
-Current State
-
-
-
-Requirement
-
-
-Business Benefit
+### Current State
 
 
 
-Functional Requirements
+### Requirement
+
+
+### Business Benefit
+
+
+
+### Functional Requirements
 
 
 
